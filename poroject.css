@@ -1,0 +1,332 @@
+.bouncy-title {
+    display: inline-block;
+    font-size: 48px;
+    color: #fff;
+    animation: bounce 10s ease-in-out infinite;
+    /* ← هنا السرعة بقت أبطأ */
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    30% {
+        transform: translateY(-25px);
+    }
+    50% {
+        transform: translateY(0);
+    }
+    70% {
+        transform: translateY(-15px);
+    }
+    90% {
+        transform: translateY(0);
+    }
+}
+
+.moving-background {
+    width: 100%;
+    height: 100vh;
+    background: linear-gradient(270deg, #ff6b6b, #f7d794, #1e90ff);
+    background-size: 600% 600%;
+    animation: gradientShift 5s ease infinite;
+}
+
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+div {
+    font-family: Tahoma;
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+    /* ملف style.css */
+}
+
+.aa {
+    color: #ffffff;
+    font-size: xx-large;
+    font-weight: bold;
+}
+
+.vvv {
+    border-radius: 16px;
+    box-shadow: #000000;
+}
+
+.hh {
+    color: #000000;
+    font-size: xx-large;
+    font-weight: bold;
+    font-family: Amiri;
+}
+
+button {
+    background-color: #ff0040;
+    font-size: 16px;
+    color: #000000;
+    border: none;
+    border-radius: 12px;
+    padding: 12px 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px #ff0040;
+}
+
+button:hover {
+    background-color: #ffffff;
+    color: #ff0040;
+    transform: scale(1.1);
+    box-shadow: 0 0 15px #3f3f3f;
+    ;
+}
+
+
+/* أيقونات وصناديق */
+
+.icon {
+    border-radius: 12px;
+}
+
+.ccc {
+    border: 1px solid #363636;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+    padding: 15px;
+    margin: 10px;
+    background-color: rgba(68, 68, 68, 0.5);
+}
+
+.uuu {
+    border: 1px solid #000000;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+    padding: 15px;
+    margin: 10px;
+    background-color: rgba(54, 54, 54, 0.05);
+}
+
+
+/* زر داكن */
+
+.qq {
+    background-color: #111;
+    font-size: 15px;
+    color: #000000;
+    border-radius: 10px;
+    padding: 10px 20px;
+    border: none;
+    box-shadow: 0 0 10px #000000;
+}
+
+
+/* نص مميز */
+
+.qqq {
+    color: #dc143c;
+    font-weight: bold;
+}
+
+.hhh {
+    font-size: 30px;
+    color: #dc143c;
+    font-weight: bold;
+}
+
+body {
+    .hero {
+        padding: 70px 20px;
+        animation: fadeln 2s ease;
+        text-align: center;
+    }
+}
+
+.jo {
+    background-color: #dc143c;
+    font-size: 160px;
+}
+
+
+/* زر دائري ثابت */
+
+.copilot-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #1e90ff;
+    color: white;
+    font-size: 28px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+}
+
+.copilot-window {
+    position: fixed;
+    bottom: 90px;
+    right: 20px;
+    width: 320px;
+    height: 400px;
+    background-color: #fff;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    z-index: 999;
+}
+
+.chat-header {
+    background-color: #1e90ff;
+    color: white;
+    padding: 10px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.chat-body {
+    flex: 1;
+    padding: 10px;
+    overflow-y: auto;
+    background-color: #f9f9f9;
+}
+
+.chat-footer {
+    display: flex;
+    padding: 10px;
+    border-top: 1px solid #ddd;
+}
+
+.chat-footer input {
+    flex: 1;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.chat-footer button {
+    margin-left: 8px;
+    padding: 8px 12px;
+    background-color: #1e90ff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.bot-message,
+.user-message {
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 8px;
+    max-width: 80%;
+}
+
+.bot-message {
+    background-color: #5f5f5f;
+    align-self: flex-start;
+}
+
+.user-message {
+    background-color: #000000;
+    align-self: flex-end;
+    text-align: right;
+}
+
+.mm {
+    border-radius: 100px;
+    padding: 10px 20px;
+    border: none;
+    box-shadow: 0 0 10px #000000;
+}
+
+.bot-message {
+    background-color: #000000;
+    align-self: flex-start;
+    margin: 5px 0;
+    padding: 8px;
+    border-radius: 8px;
+    max-width: 80%;
+    white-space: pre-wrap;
+    overflow: hidden;
+    animation: typing 1s steps(30, end);
+}
+
+@keyframes typing {
+    from {
+        width: 0;
+    }
+    to {
+        width: 100%;
+    }
+}
+
+body {
+    background-color: #f9f9f9;
+    font-family: 'Segoe UI', sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.social-links {
+    display: flex;
+    gap: 20px;
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 20px;
+    background-color: #ffffff;
+    border: 2px solid #ddd;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    font-weight: bold;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease-in-out;
+    animation: bounce 2.5s infinite ease-in-out;
+}
+
+.social-btn img {
+    text-align: center;
+    width: 24px;
+    height: 24px;
+}
+
+.social-btn:hover {
+    text-align: center;
+    transform: translateY(-8px);
+    background-color: #f0f0f0;
+}
+
+@keyframes bounce {
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}

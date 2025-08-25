@@ -1,0 +1,59 @@
+div {
+    text-align: center;
+}
+
+body {
+    font-family: Tahoma;
+    background: linear-gradient( #ff0040, rgb(0, 217, 255), rgb(0, 0, 0));
+    background-size: 400% 400%;
+    animation: gradientBG 5s ease infinite;
+    color: white;
+    text-align: center;
+    overflow-x: hidden;
+}
+
+.login-box {
+    background-color: rgb(94, 94, 94);
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    height: 400px;
+    justify-content: center;
+    text-align: center;
+}
+
+input[type="email"],
+input[type="password"] {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+input[type="submit"] {
+    background-color: #1a73e8;
+    transform: scale(1.1);
+    color: white;
+    border: none;
+    padding: 10px;
+    width: 115px;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    align-items: center;
+}
+
+input[type="submit"]:hover {
+    background-color: #1669c1;
+    justify-content: center;
+    text-align: center;
+}
+
+.Next {
+    background-color: #002fff;
+    color: #000000;
+    justify-content: center;
+    text-align: center;
+}
